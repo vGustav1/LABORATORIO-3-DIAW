@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sistema de Matrículas">
+  <rect width="64" height="64" rx="14" fill="#0f74de"/>
+  <path d="M14 19.5c6.5-3.2 12.2-3 18 1.2v25.6c-5.8-4-11.5-4.3-18-1.2z" fill="#ffffff" fill-opacity="0.82"/>
+  <path d="M50 19.5c-6.5-3.2-12.2-3-18 1.2v25.6c5.8-4 11.5-4.3 18-1.2z" fill="#ffffff"/>
+  <path d="M36.5 33.5l4 4 7.5-8.5" fill="none" stroke="#0f74de" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
