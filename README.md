@@ -689,15 +689,6 @@ Guia para contribuições ao projeto.
 
 ---
 
-## 🙏 Agradecimentos
-
-Gostaria de agradecer aos seguintes canais e pessoas que foram fundamentais para o desenvolvimento deste projeto:
-
-* [**Engenharia de Software PUC Minas**](https://www.instagram.com/engsoftwarepucminas/) - Pelo apoio institucional, estrutura acadêmica e fomento à inovação e boas práticas de engenharia.
-* [**Prof. Dr. João Paulo Aramuni**](https://github.com/joaopauloaramuni) - Pelo enunciado do laboratório, pelos ensinamentos de **Desenvolvimento e Integração de Aplicações Web** e pelo template deste README.
-
----
-
 ## 📄 Licença
 
 Este projeto é distribuído sob a **[Licença MIT](LICENSE)**.
